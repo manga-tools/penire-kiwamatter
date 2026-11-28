@@ -233,7 +233,7 @@ body{background:var(--ink);color:var(--white);font-family:'Noto Sans JP',sans-se
   <div class="title-glow"></div>
   <div class="title-inner">
     <div class="t-main">マンガ<br>ペン入れ<br>極マッター</div>
-    <div class="t-ver">MPK Ver 0.95</div>
+    <div class="t-ver">MPK Ver 0.96</div>
     <div class="t-desc">
       直線・曲線、各5問を繰り返す。<br>
       時間内にできるだけ高精度で描き続けよう。
@@ -325,7 +325,7 @@ body{background:var(--ink);color:var(--white);font-family:'Noto Sans JP',sans-se
     <!-- 統計 -->
     <div class="r-stats" id="r-stats"></div>
     <div class="r-btns">
-      <button class="rbtn p" onclick="showAd()">もう一度</button>
+      <button class="rbtn p" onclick="retryGame()">もう一度</button>
       <button class="rbtn x" onclick="shareResult()">結果画像保存</button>
       <button class="rbtn s" onclick="showScreen('s-title')">タイトルへ</button>
     </div>
@@ -1971,6 +1971,8 @@ function adClick(){
 AD_LIST.forEach(a=>{ const i=new Image(); i.src=a.img; });
 
 function adContinue(){ if(G.isPractice) startPractice(); else startGame(); }
+// Ver 0.96：「もう一度」は広告をはさまず、すぐ次を始める（広告の効果が小さかったため）
+function retryGame(){ if(G.isPractice) startPractice(); else startGame(); }
 
 function prBuildSlots(W,H,phaseIdx){
   // 難易度を毎問ランダムに（本番の「ループごとに直線が長く・曲線がキツく」を最初から織り交ぜる）
