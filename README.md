@@ -8,5 +8,5 @@
 
 ## 経緯
 - 2026-06〜08 作成。更新は GitHub のブラウザから手でアップロードしていた
-- 2026-11-14 `~/code/penire-kiwamatter` にクローン。以後は GitHub Desktop で Commit → Push すると公開ページに反映される
+- 2026-11-14 `~/code/penire-kiwamatter` にクローン。以後は main に Push すると公開ページに反映される（作業の決まりは CLAUDE.md）
 - 旧バージョンの html は Dropbox `00_AI作業/アーカイブ/ペン入れ極マッター_旧版/`
